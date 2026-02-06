@@ -20,6 +20,7 @@ Groups help organize users and manage permissions collectively, making it easier
 - [x] It is needed because creating groups modifies system files requiring admin rights.
 
 ### adding users to group
+
 **adduser** [username] [groupname]
 
     sudo adduser stephen DevOps
@@ -54,9 +55,11 @@ groupdel [groupname]
 
 sudo groupdel programmer
 sudo groupdel DevOps
+
 ![delete group](images/delete%20group.png)
 
 **NOTES:**
+
 - [x] Run the delgroup command with sudo privileges to remove the group `programmer and DevOps` .
 - [x] This command removes only the group, not any user account named `programmer or DevOps`.
 - [x] Ensure no usershave the group name as their primary primary group before deleting, or you may cause permission issues.

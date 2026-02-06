@@ -10,9 +10,10 @@ To view system User Account info, key file are involved:
 ### ***How to Execute***
 
 `cat /etc/passwd `
-![etc-user](images/etc-user.png
-) 
 
+![etc-user](images/etc-user.png) 
+
+**NOTES:** 
 
 - [x] Reads and output the entire user account list to the terminal
 - [x] Useful for checking which users exist or inspecting system user details
@@ -20,4 +21,5 @@ To view system User Account info, key file are involved:
 - [x] Use command like `grep` to filter the output 
 
 `cat /etc/passwd | grep /home`
+
 ![user-grep](images/user-grep.png) 
