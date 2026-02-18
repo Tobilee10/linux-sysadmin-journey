@@ -6,12 +6,12 @@
 
 **Step1: Update the System, Install Apache and Verify Status2**
 
-sudo dnf -y upate 
-sudo dnf install -y httpd
+	sudo dnf -y upate 
+	sudo dnf install -y httpd
 
 **Step2: Start and Enable Apache (httpd)**
 
-sudo systemctl status httpd
+	sudo systemctl status httpd
 
 ![status](../../images/httpd-disabled.png)
 
