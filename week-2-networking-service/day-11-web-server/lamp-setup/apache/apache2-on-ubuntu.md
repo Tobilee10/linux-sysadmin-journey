@@ -11,31 +11,31 @@ sudo apt install -y apache2
 
 **Step2: Start and Enable Apache (httpd)**
 
-sudo systemctl start apache2
+	sudo systemctl start apache2
 ![start-apa](../../images/start-apa.png)
 
-sudo systemctl enable apache2
+	sudo systemctl enable apache2
 ![enable](../../images/enable-apa.png)
 
-sudo systemctl status apache2.service
+	sudo systemctl status apache2.service
 ![status](../../images/status1-apa.png)
 
-sudo systemctl stop apache2.service
+	sudo systemctl stop apache2.service
 ![stop](../../images/stop-apa.png)
-sudo systemctl disable apache2.service
+	sudo systemctl disable apache2.service
 
-sudo systemctl disable apache2
+	sudo systemctl disable apache2
 ![disable](../../images/disable-apa.png)
 
 
 **Testing Apache**
 
-Terminal: http://localhost
+**Terminal: http://localhost**
 
-![](../../images/curl-localhost.png)
+![Test](../../images/curl-localhost.png)
 
-open your web browser
-localhost
+	open your web browser
+**localhost**
 
 
 ## Changing Port 
